@@ -1,0 +1,40 @@
+23:16:46 [INFO] app.agent.task_manager: Loaded 15 tasks from C:\Users\sriya\OneDrive\Desktop\ClientAgent\data\tasks.json
+23:16:46 [INFO] app.agent.client_agent: Client Agent starting workflow for: Build a responsive landing page for a startup
+23:16:46 [INFO] app.agent.client_agent: Decision: action=SUBMIT_TO_PROOFRAIL
+23:16:46 [INFO] app.proofrail.status_service: Waiting for task bb1abe7d-cd1b-435e-9564-870a63b9c867 (attempt 1/120, status: IN_PROGRESS)
+23:16:55 [INFO] app.payment.x402_client: Handling HTTP 402 payment requirement from ProofRail
+23:16:55 [INFO] app.payment.x402_client: Payment required: amount=0.01 token=ALGO network=algorand:SGO1GKSzyE7IEPItTxCByw9x8FmnrCDexi9/cOUJOiI= receiver=POUKJ2AQQBAS4DTIQNST7IEVXZ2ETJYPUUETEIVMW35JXHMAR4OS6FTOJ4
+23:16:55 [INFO] app.payment.x402_client: Payment approved by policy. Signing...
+23:17:01 [WARNING] app.proofrail.client: ProofRail HTTP 402: method=POST path=http://127.0.0.1:9690/api/v1/tasks/bb1abe7d-cd1b-435e-9564-870a63b9c867/payment detail=native ALGO transaction submission failed: msgpack decode error [pos 1]: only encoded map or array can be decoded into a struct
+Traceback (most recent call last):
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\main.py", line 146, in main
+    result = agent.run(request)
+             ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\app\agent\client_agent.py", line 156, in run
+    payment = self._authorize_verified_payment(final_task)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\app\agent\client_agent.py", line 428, in _authorize_verified_payment
+    result = self.proofrail.submit_payment(task.id, signed_payment)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\app\proofrail\client.py", line 260, in submit_payment
+    data = self._post(url, json=signed_payment)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\app\proofrail\client.py", line 136, in _post
+    return self._request("POST", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\app\proofrail\client.py", line 109, in _request
+    raise PaymentRequiredError(message, payment_requirements=body)
+app.proofrail.client.PaymentRequiredError: ProofRail requires payment (HTTP 402): native ALGO transaction submission failed: msgpack decode error [pos 1]: only encoded map or array can be decoded into a struct
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\main.py", line 169, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\sriya\OneDrive\Desktop\ClientAgent\main.py", line 148, in main
+    print(f"\n\u274c Error: {exc}")
+  File "C:\Users\sriya\AppData\Local\Programs\Python\Python311\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 2: character maps to <undefined>

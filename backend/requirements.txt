@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+py-algorand-sdk
+python-dotenv
+pydantic-settings
+pytest
+httpx
+x402-avm[httpx,avm]

@@ -1,0 +1,18 @@
+INFO:     127.0.0.1:57189 - "GET /api/v1/discover HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "POST /api/v1/clients/register HTTP/1.1" 200 OK
+[PROOFRAIL] Task created: a0ced232-4634-4a48-9705-1d8e6d560685
+[PROOFRAIL] Assigned to webforge_001
+INFO:     127.0.0.1:57189 - "POST /api/v1/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685/result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685/deliverables HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685/verification HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57189 - "GET /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685/payment-requirements HTTP/1.1" 200 OK
+[X402] Payment verification started: task_id=a0ced232-4634-4a48-9705-1d8e6d560685 token=ALGO asset_id=none amount=10000 receiver=POUKJ2AQQBAS4DTIQNST7IEVXZ2ETJYPUUETEIVMW35JXHMAR4OS6FTOJ4
+[X402] Native payment verified: type=pay token=ALGO asset_id=none amount=10000 sender=TICMXPWYLCWHAVXOLXUST53ZACCUJVGI2QR6N3LYSKQBJPSXL25OS6MHWA receiver=POUKJ2AQQBAS4DTIQNST7IEVXZ2ETJYPUUETEIVMW35JXHMAR4OS6FTOJ4 result=PASS
+[GO PLAUSIBLE] Payment rejected: native ALGO transaction submission failed: Incorrect padding
+INFO:     127.0.0.1:58425 - "POST /api/v1/tasks/a0ced232-4634-4a48-9705-1d8e6d560685/payment HTTP/1.1" 402 Payment Required

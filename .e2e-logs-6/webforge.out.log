@@ -1,0 +1,12 @@
+
+> webforge-agent@1.0.0 start
+> node dist/index.js
+
+============================================================
+WebForge Agent v1.0.0
+Agent: WebForge Agent (Web Development)
+============================================================
+[WebForge] Registered with ProofRail as webforge_001
+[WebForge] WebForge Agent listening on http://127.0.0.1:8580
+[WebForge] ProofRail mode: real
+[WebForge] LLM provider: mock (mock-developer)

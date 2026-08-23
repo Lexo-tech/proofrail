@@ -1,0 +1,17 @@
+INFO:     127.0.0.1:62923 - "GET /api/v1/discover HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "POST /api/v1/clients/register HTTP/1.1" 200 OK
+[PROOFRAIL] Task created: 3f7d8131-effd-46df-b73f-c2c0087fe663
+[PROOFRAIL] Assigned to webforge_001
+INFO:     127.0.0.1:62923 - "POST /api/v1/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663/result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663/deliverables HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663/verification HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62923 - "GET /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663/payment-requirements HTTP/1.1" 200 OK
+[X402] Payment verification started: task_id=3f7d8131-effd-46df-b73f-c2c0087fe663 token=ALGO asset_id=none amount=10000 receiver=POUKJ2AQQBAS4DTIQNST7IEVXZ2ETJYPUUETEIVMW35JXHMAR4OS6FTOJ4
+[GO PLAUSIBLE] Payment rejected: native ALGO payment signature is invalid
+INFO:     127.0.0.1:62923 - "POST /api/v1/tasks/3f7d8131-effd-46df-b73f-c2c0087fe663/payment HTTP/1.1" 402 Payment Required

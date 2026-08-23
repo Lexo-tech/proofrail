@@ -1,0 +1,17 @@
+INFO:     127.0.0.1:56895 - "GET /api/v1/discover HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "POST /api/v1/clients/register HTTP/1.1" 200 OK
+[PROOFRAIL] Task created: a81f24a1-36a7-480d-8a87-3925d59a2c8e
+[PROOFRAIL] Assigned to webforge_001
+INFO:     127.0.0.1:56895 - "POST /api/v1/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e/result HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e/deliverables HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e/verification HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56895 - "GET /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e/payment-requirements HTTP/1.1" 200 OK
+[X402] Payment verification started: task_id=a81f24a1-36a7-480d-8a87-3925d59a2c8e token=ALGO asset_id=none amount=10000 receiver=POUKJ2AQQBAS4DTIQNST7IEVXZ2ETJYPUUETEIVMW35JXHMAR4OS6FTOJ4
+[X402] Native payment verified: type=pay token=ALGO asset_id=none amount=10000 sender=TICMXPWYLCWHAVXOLXUST53ZACCUJVGI2QR6N3LYSKQBJPSXL25OS6MHWA receiver=POUKJ2AQQBAS4DTIQNST7IEVXZ2ETJYPUUETEIVMW35JXHMAR4OS6FTOJ4 result=PASS
+INFO:     127.0.0.1:56922 - "POST /api/v1/tasks/a81f24a1-36a7-480d-8a87-3925d59a2c8e/payment HTTP/1.1" 500 Internal Server Error

@@ -1,0 +1,7 @@
+23:17:56 [INFO] app.agent.task_manager: Loaded 16 tasks from C:\Users\sriya\OneDrive\Desktop\ClientAgent\data\tasks.json
+23:17:56 [INFO] app.agent.client_agent: Client Agent starting workflow for: Build a responsive landing page for a startup
+23:17:56 [INFO] app.agent.client_agent: Decision: action=SUBMIT_TO_PROOFRAIL
+23:17:57 [INFO] app.proofrail.status_service: Waiting for task f38f8294-375f-4655-a57c-700b78ac2974 (attempt 1/120, status: IN_PROGRESS)
+23:18:06 [INFO] app.payment.x402_client: Handling HTTP 402 payment requirement from ProofRail
+23:18:06 [INFO] app.payment.x402_client: Payment required: amount=0.01 token=ALGO network=algorand:SGO1GKSzyE7IEPItTxCByw9x8FmnrCDexi9/cOUJOiI= receiver=POUKJ2AQQBAS4DTIQNST7IEVXZ2ETJYPUUETEIVMW35JXHMAR4OS6FTOJ4
+23:18:06 [INFO] app.payment.x402_client: Payment approved by policy. Signing...
